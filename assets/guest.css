@@ -1,0 +1,58 @@
+.g-site{background:var(--page);color:var(--ink);font-family:var(--sans)}
+.g-site .reader{display:flex;flex-direction:column;height:100vh;height:100dvh;background:var(--page)}
+.g-width{width:min(89%,720px);margin-inline:auto}
+.g-site .g-scroll{overflow-y:auto;min-height:0;flex:1;scrollbar-gutter:stable both-edges}
+.g-site a{text-decoration:none}
+.g-bar{background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.g-bar .g-width,.g-controls,.g-name,.g-meta,.g-pager{display:flex;align-items:center;gap:10px}
+.g-bar .g-width,.g-controls,.g-pager{justify-content:space-between}
+.g-bar .g-width{min-height:60px}
+.g-name{font:650 19px var(--serif);white-space:nowrap}
+.g-site .g-enhance{display:none}
+.g-js .g-site .g-enhance{display:inline-flex;align-items:center;gap:4px}
+.g-site .g-bar button,.g-controls button,.g-meta button{border-radius:6px;color:var(--teal);padding:9px}
+.g-controls{width:min(89%,720px);margin:2px auto;border-bottom:1px solid var(--line);min-height:42px}
+.g-controls [aria-pressed=true],.g-site button:hover{background-color:var(--sel)}
+.g-site #theme{font-size:20px}
+.g-cover{background:linear-gradient(90deg,#f7fcf9ed,transparent 77%),url(valley.webp) center 55%/cover;color:#173d34}
+.dark .g-cover{background:linear-gradient(90deg,#1b2929f5,#19323170),url(valley.webp) center 55%/cover;color:var(--ink)}
+.g-cover .g-width{padding:54px 0 50px}
+.g-cover h1{font:650 clamp(32px,5.5vw,50px)/1.4 var(--serif);letter-spacing:.08em;margin:10px 0 25px}
+.g-cover .g-start{display:inline-flex;border-radius:7px;background:var(--button);padding:12px 20px;color:white;letter-spacing:.06em}
+.g-cover .g-start:hover{filter:brightness(1.12)}
+.g-directory{padding:32px 0 max(68px,env(safe-area-inset-bottom))}
+.g-directory h2{font:600 24px var(--serif);display:flex;align-items:center;gap:15px}
+.g-directory h2 small{font:500 13px var(--sans);color:var(--teal);letter-spacing:.08em;border-right:1px solid var(--line);padding-right:16px}
+.g-directory ol{padding:0;list-style:none;margin:16px 0 34px;border-top:1px solid var(--line)}
+.g-directory li a{display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:12px;min-height:57px;padding:10px 6px;border-bottom:1px solid var(--line);color:var(--ink)}
+.g-directory li a:hover,.g-directory li .g-last{background:var(--faint);color:var(--teal)}
+.g-directory li b{font:500 18px/1.5 var(--serif)}
+.g-directory li span,.g-directory li small,.g-meta{font-size:13px;font-variant-numeric:tabular-nums;color:var(--soft)}
+.g-cover .g-meta{color:inherit}
+.g-meta button{margin-left:auto}
+.g-site article{max-width:690px;padding:clamp(26px,6vh,54px) 0 50px;overflow-wrap:anywhere}
+.g-site article h1{margin:.45em 0;font:650 calc(1.52 * var(--reader-size,19px))/1.5 var(--serif)}
+.g-star{margin:20px 0 28px;color:#b59258;text-align:center}
+.g-star:before,.g-star:after{display:inline-block;content:"";vertical-align:middle;width:22%;height:1px;background:var(--line);margin:0 15px}
+.g-site .read-body{font:var(--reader-size,19px)/1.97 var(--serif);letter-spacing:.035em}
+.g-site .read-body p{margin:0 0 .7em;min-height:1em}
+.g-site .read-body img,.g-site article audio{max-width:100%;height:auto;display:block;margin:1.25em auto}
+.g-site .read-body pre{white-space:pre-wrap}
+.g-site .read-body blockquote{margin:1.1em 0;padding-left:1em;border-left:3px solid var(--teal);color:var(--copy)}
+.g-pager{border-top:1px solid var(--line);margin-top:34px;padding:20px 0}
+.g-pager>*{flex:1;min-height:44px;padding-top:10px}
+.g-pager :nth-child(2){text-align:center}
+.g-pager :last-child{text-align:right}
+.g-site #message{position:fixed;bottom:20%;left:50%;transform:translateX(-50%);border-radius:8px;background:var(--ink);color:var(--bg);padding:10px 20px}
+@media(max-width:540px){
+ .g-site .g-scroll{scrollbar-gutter:auto}
+ .g-bar .g-width{width:94%;gap:4px;min-height:52px}
+ .g-bar .g-name{font-size:16px;gap:5px;overflow:hidden}
+ .g-site .g-bar button{font-size:13px;white-space:nowrap;padding:8px 5px}
+ .g-cover .g-width{padding:36px 0}
+ .g-directory li a{gap:4px;padding-inline:0}
+ .g-directory li b{font-size:17px}
+ .g-directory li small{font-size:12px}
+ .g-meta{font-size:12px;gap:0}
+ .g-meta button{padding:6px 0}
+}
